@@ -1,0 +1,21 @@
+technique_id,tactic,required_data_source,splunk_search_name,enabled
+T1059.004,Execution,linux:audit,Linux Auditd Shell Execution by Non-User Account,true
+T1059.004,Execution,linux:audit,Linux Auditd Shell from Web or Application Directory,true
+T1053.003,Persistence,linux:audit,Linux Auditd Edit Cron Table Parameter,true
+T1053.002,Persistence,linux:audit,Linux Auditd At Application Execution,true
+T1136.001,Persistence,linux:audit,Linux Auditd Add User Account,true
+T1547.006,Persistence,linux:audit,Linux Auditd Insert Kernel Module Using Insmod Utility,true
+T1547.006,Persistence,linux:audit,Linux Auditd Install Kernel Module Using Modprobe Utility,true
+T1548.003,Privilege Escalation,linux:audit,Linux Auditd Sudo Or Su Execution,true
+T1548.003,Privilege Escalation,linux:audit,Linux Auditd Nopasswd Entry In Sudoers File,true
+T1548.001,Privilege Escalation,linux:audit,Linux Auditd Setuid Using Chmod Utility,true
+T1068,Privilege Escalation,linux:audit,Linux Auditd Possible Setuid Execve Privesc,true
+T1222.002,Defense Evasion,linux:audit,Linux Auditd File Permission Modification Via Chmod,true
+T1222.002,Defense Evasion,linux:audit,Linux Auditd Change File Owner To Root,true
+T1003.008,Credential Access,linux:audit,Linux Auditd Possible Access To Credential Files,true
+T1555.005,Credential Access,linux:audit,Linux Auditd Find Credentials From Password Managers,true
+T1552.004,Credential Access,linux:audit,Linux Auditd Private Keys and Certificate Enumeration,true
+T1033,Discovery,linux:audit,Linux Auditd Whoami User Discovery,true
+T1083,Discovery,linux:audit,Linux Auditd Database File And Directory Discovery,true
+T1485,Impact,linux:audit,Linux Auditd Dd File Overwrite,true
+T1489,Impact,linux:audit,Linux Auditd Auditd Service Stop,true
